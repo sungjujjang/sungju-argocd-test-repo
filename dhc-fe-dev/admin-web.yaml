@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: admin-web
-          image: sungjujjang/admin_web:20260919-162909
+          image: sungjujjang/admin_web:20260929-164316
           ports:
             - containerPort: 80
 ---
