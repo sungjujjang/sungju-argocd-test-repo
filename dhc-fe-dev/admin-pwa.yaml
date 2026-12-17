@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: admin-pwa
-          image: sungjujjang/admin_pwa:20261215-094414
+          image: sungjujjang/admin_pwa:20261217-130724
           ports:
             - containerPort: 80
 ---
