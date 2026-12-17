@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: user-pwa
-          image: sungjujjang/user_pwa:20261217-142416
+          image: sungjujjang/user_pwa:20261217-151711
           ports:
             - containerPort: 80
 ---
